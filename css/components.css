@@ -1,0 +1,446 @@
+/* ===========================================
+   COMPONENTS.CSS
+===========================================*/
+
+/* ---------- Section Header ---------- */
+
+.section-header{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.section-header span{
+    color:var(--primary);
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-size:15px;
+}
+
+.section-header h2{
+    margin-top:12px;
+    margin-bottom:18px;
+}
+
+.section-header p{
+    max-width:750px;
+    margin:auto;
+}
+
+
+/* ---------- Feature Card ---------- */
+
+.feature-card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    padding:40px;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:.35s;
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+.feature-card::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:5px;
+
+background:var(--primary);
+
+transform:scaleX(0);
+
+transition:.35s;
+
+}
+
+.feature-card:hover::before{
+
+transform:scaleX(1);
+
+}
+
+
+/* ---------- Icons ---------- */
+
+.icon-circle{
+
+width:70px;
+
+height:70px;
+
+border-radius:50%;
+
+background:#eaf5ec;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:28px;
+
+margin-bottom:25px;
+
+}
+
+
+/* ---------- Research Card ---------- */
+
+.research-card{
+
+padding:35px;
+
+border-radius:20px;
+
+background:white;
+
+box-shadow:var(--shadow-sm);
+
+transition:.35s;
+
+}
+
+.research-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:var(--shadow-lg);
+
+}
+
+.research-card h3{
+
+margin-bottom:15px;
+
+color:var(--secondary);
+
+}
+
+.research-card p{
+
+margin-bottom:25px;
+
+}
+
+.research-card a{
+
+color:var(--primary);
+
+font-weight:600;
+
+}
+
+
+/* ---------- Statistics ---------- */
+
+.stats{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:25px;
+
+margin-top:70px;
+
+}
+
+.stat{
+
+background:white;
+
+padding:40px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:var(--shadow-sm);
+
+}
+
+.stat h2{
+
+font-size:48px;
+
+color:var(--primary);
+
+margin-bottom:10px;
+
+}
+
+.stat p{
+
+font-size:16px;
+
+}
+
+
+/* ---------- Skills ---------- */
+
+.skill-card{
+
+padding:30px;
+
+background:white;
+
+border-radius:20px;
+
+box-shadow:var(--shadow-sm);
+
+transition:.35s;
+
+}
+
+.skill-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.skill-card h3{
+
+margin-bottom:20px;
+
+}
+
+.skill{
+
+display:flex;
+
+justify-content:space-between;
+
+margin-bottom:14px;
+
+}
+
+.progress{
+
+height:8px;
+
+background:#eee;
+
+border-radius:10px;
+
+overflow:hidden;
+
+}
+
+.progress span{
+
+display:block;
+
+height:100%;
+
+background:var(--primary);
+
+}
+
+
+/* ---------- Timeline ---------- */
+
+.timeline{
+
+position:relative;
+
+padding-left:30px;
+
+}
+
+.timeline::before{
+
+content:"";
+
+position:absolute;
+
+left:8px;
+
+top:0;
+
+width:3px;
+
+height:100%;
+
+background:var(--primary);
+
+}
+
+.timeline-item{
+
+position:relative;
+
+margin-bottom:40px;
+
+padding-left:35px;
+
+}
+
+.timeline-item::before{
+
+content:"";
+
+position:absolute;
+
+left:-3px;
+
+top:5px;
+
+width:20px;
+
+height:20px;
+
+border-radius:50%;
+
+background:var(--primary);
+
+}
+
+
+/* ---------- Gallery ---------- */
+
+.gallery{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:20px;
+
+}
+
+.gallery img{
+
+width:100%;
+
+height:260px;
+
+object-fit:cover;
+
+border-radius:18px;
+
+transition:.35s;
+
+cursor:pointer;
+
+}
+
+.gallery img:hover{
+
+transform:scale(1.04);
+
+}
+
+
+/* ---------- Publication ---------- */
+
+.publication{
+
+padding:30px;
+
+background:white;
+
+border-left:6px solid var(--primary);
+
+border-radius:15px;
+
+margin-bottom:25px;
+
+box-shadow:var(--shadow-sm);
+
+}
+
+.publication h3{
+
+margin-bottom:12px;
+
+}
+
+
+/* ---------- Contact ---------- */
+
+.contact-card{
+
+background:white;
+
+padding:45px;
+
+border-radius:25px;
+
+box-shadow:var(--shadow-md);
+
+text-align:center;
+
+}
+
+.contact-card h2{
+
+margin-bottom:20px;
+
+}
+
+.contact-card p{
+
+margin-bottom:35px;
+
+}
+
+
+/* ---------- Responsive ---------- */
+
+@media(max-width:992px){
+
+.stats{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.gallery{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.stats{
+
+grid-template-columns:1fr;
+
+}
+
+.gallery{
+
+grid-template-columns:1fr;
+
+}
+
+}
